@@ -1,0 +1,127 @@
+{
+  "seed": 42,
+  "split": "test",
+  "n": 20,
+  "claims": [
+    {
+      "dataset": "RAWFC",
+      "split": "test",
+      "claim_id": "266752",
+      "gold": "false"
+    },
+    {
+      "dataset": "RAWFC",
+      "split": "test",
+      "claim_id": "259154",
+      "gold": "false"
+    },
+    {
+      "dataset": "RAWFC",
+      "split": "test",
+      "claim_id": "104584",
+      "gold": "half-true"
+    },
+    {
+      "dataset": "RAWFC",
+      "split": "test",
+      "claim_id": "149013",
+      "gold": "half-true"
+    },
+    {
+      "dataset": "RAWFC",
+      "split": "test",
+      "claim_id": "269799",
+      "gold": "true"
+    },
+    {
+      "dataset": "RAWFC",
+      "split": "test",
+      "claim_id": "183462",
+      "gold": "true"
+    },
+    {
+      "dataset": "LIAR-RAW",
+      "split": "test",
+      "claim_id": "3706",
+      "gold": "pants-fire"
+    },
+    {
+      "dataset": "LIAR-RAW",
+      "split": "test",
+      "claim_id": "2877",
+      "gold": "false"
+    },
+    {
+      "dataset": "LIAR-RAW",
+      "split": "test",
+      "claim_id": "8372",
+      "gold": "barely-true"
+    },
+    {
+      "dataset": "LIAR-RAW",
+      "split": "test",
+      "claim_id": "1450",
+      "gold": "half-true"
+    },
+    {
+      "dataset": "LIAR-RAW",
+      "split": "test",
+      "claim_id": "4929",
+      "gold": "mostly-true"
+    },
+    {
+      "dataset": "LIAR-RAW",
+      "split": "test",
+      "claim_id": "2305",
+      "gold": "true"
+    },
+    {
+      "dataset": "WeiboEval",
+      "split": "test",
+      "claim_id": "7",
+      "gold": "false"
+    },
+    {
+      "dataset": "WeiboEval",
+      "split": "test",
+      "claim_id": "680",
+      "gold": "false"
+    },
+    {
+      "dataset": "WeiboEval",
+      "split": "test",
+      "claim_id": "401",
+      "gold": "false"
+    },
+    {
+      "dataset": "WeiboEval",
+      "split": "test",
+      "claim_id": "284",
+      "gold": "half-true"
+    },
+    {
+      "dataset": "WeiboEval",
+      "split": "test",
+      "claim_id": "719",
+      "gold": "half-true"
+    },
+    {
+      "dataset": "WeiboEval",
+      "split": "test",
+      "claim_id": "66",
+      "gold": "true"
+    },
+    {
+      "dataset": "WeiboEval",
+      "split": "test",
+      "claim_id": "713",
+      "gold": "true"
+    },
+    {
+      "dataset": "WeiboEval",
+      "split": "test",
+      "claim_id": "97",
+      "gold": "true"
+    }
+  ]
+}

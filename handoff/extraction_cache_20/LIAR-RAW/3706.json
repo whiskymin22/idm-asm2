@@ -1,0 +1,315 @@
+{
+  "schema_version": "huu-cache-v1",
+  "dataset": "LIAR-RAW",
+  "split": "test",
+  "claim_id": "3706",
+  "event_id": "3706.json",
+  "claim": "Says people in Africa literally walk two and three hundred miles in order to vote.",
+  "gold": "pants-fire",
+  "raw_label": "pants-fire",
+  "explain": "None of the African elections officials we spoke with heard of any case of someone walking 200 to 300 miles to vote. In fact, they wanted to know where Bennett got his information from. We would, too. We searched news accounts of the recent elections in Chad, Uganda, Nigeria and elsewhere and found no instance of people walking hundreds of miles in order to vote.",
+  "label_space": [
+    "pants-fire",
+    "false",
+    "barely-true",
+    "half-true",
+    "mostly-true",
+    "true"
+  ],
+  "max_rounds": 4,
+  "language": "en",
+  "llm": {
+    "model": "gpt-4o-mini",
+    "temperature": 0.0,
+    "max_report_chars": 12000
+  },
+  "reports": [
+    {
+      "report_id": "2071309",
+      "link": "https://www.npr.org/2020/10/18/924182086/early-voting-analysis-historic-turnout-drives-long-lines-administrative-errors",
+      "domain": "npr.org",
+      "domain_raw": "https://www.npr.org/2020/10/18/924182086/early-voting-analysis-historic-turnout-drives-long-lines-administrative-errors",
+      "content": "`` Despite some of those concern , thing be go at this point reasonably well , `` say former Deputy Postmaster General Ronald Stroman , speak specifically about the expansion of voting by mail .\n More than 26 million people have vote a of Saturday , accord to the U .\n That 's more than six time the number of vote cast by the same point in 2016 .\n While there be still more than two week to go before Election Day , here be some takeaway from the vote that have already be cast .\n Democrats be come in force Polling data have indicate for month that Democrats have intend to vote early at much high rate than Republicans , who be react to President Trump 's near-constant false claim that vote by mail would lead to widespread fraud .\n Democrats have cast about 53 % of the early vote , accord to predictive analysis by the data firm TargetSmart , which use voter data beyond party registration to project turnout trend .",
+      "injected": false
+    },
+    {
+      "report_id": "6746723",
+      "link": "https://www.whitehouse.gov/about-the-white-house/our-government/elections-and-voting/",
+      "domain": "whitehouse.gov",
+      "domain_raw": "https://www.whitehouse.gov/about-the-white-house/our-government/elections-and-voting/",
+      "content": "National Security Council Office of Intergovernmental Affairs Office of Management and Budget Office of National Drug Control Policy Office of Public Engagement Office of Science and Technology Policy Priorities One of the most important right of American citizen be the franchise—the right to vote .\n Originally under the Constitution , only white male citizen over the age of 21 be eligible to vote .\n This shameful injustice have be correct and vote right have be extend several time over the course of our history .\n Today , citizens over the age of 18 can not be deny the right to vote on the basis of race , religion , sex , disability , or sexual orientation .",
+      "injected": false
+    },
+    {
+      "report_id": "821867",
+      "link": "https://www.scotsman.com/news",
+      "domain": "scotsman.com",
+      "domain_raw": "https://www.scotsman.com/news",
+      "content": "Scotsman say Columnists Friday until power restore in north east Scotland Weather False hope warn a frustration mount over Storm Arwen power outage WeatherPolitics Boris and co think they can get away with subvert democracy .",
+      "injected": false
+    },
+    {
+      "report_id": "9103609",
+      "link": "https://www.vote.pa.gov/Register-to-Vote/Pages/How-to-Register-to-Vote.aspx",
+      "domain": "vote.pa.gov",
+      "domain_raw": "https://www.vote.pa.gov/Register-to-Vote/Pages/How-to-Register-to-Vote.aspx",
+      "content": "Page Content How and Where to Register to Vote There be 4 convenient way to register to vote or update your registration .\n You must register to vote at the address where you actually live .\n To register to vote .\n The voter registration card will show your name , address , party affiliation , and the address where you will vote .",
+      "injected": false
+    },
+    {
+      "report_id": "613209",
+      "link": "https://www.chicagotribune.com/nation-world/ct-romney-trump-charlottesville-20170818-story.html",
+      "domain": "chicagotribune.com",
+      "domain_raw": "https://www.chicagotribune.com/nation-world/ct-romney-trump-charlottesville-20170818-story.html",
+      "content": "Trump , Romney say , should also make clear `` there be no conceivable comparison or moral equivalency between the Nazis -- who brutally murder million of Jews and who hundred of thousand of Americans give their life to defeat -- and the counterprotesters who be outrage to see fools parade the Nazi flag , Nazi armband and Nazi salute .",
+      "injected": false
+    },
+    {
+      "report_id": "6688737",
+      "link": "https://www.sandiegouniontribune.com/sdut-state-senate-considers-public-records-amendment-2013jun25-story.html",
+      "domain": "sandiegouniontribune.com",
+      "domain_raw": "https://www.sandiegouniontribune.com/sdut-state-senate-considers-public-records-amendment-2013jun25-story.html",
+      "content": "Lawmakers later vote to reverse the change and maintain the current rule for record request , include a provision give agency 10 day to respond .\n The proposal be expect to go before two Senate committee -Governance and Finance , and Appropriations - on Tuesday before a floor vote in that chamber Thursday .",
+      "injected": false
+    },
+    {
+      "report_id": "5646437",
+      "link": "https://www.aclu.org/other/oppose-voter-id-legislation-fact-sheet",
+      "domain": "aclu.org",
+      "domain_raw": "https://www.aclu.org/other/oppose-voter-id-legislation-fact-sheet",
+      "content": "Oppose Voter ID Legislation - Fact Sheet BackgroundVoter identification law be a part of an ongoing strategy to roll back decade of progress on vote right .\n Seven state have strict photo ID law , under which voter must present one of a limited set of form of government-issued photo ID in order to cast a regular ballot .\n Voter ID law deprive many voter of their right to vote , reduce participation , and stand in direct opposition to our country ’ s trend of include more Americans in the democratic process .",
+      "injected": false
+    },
+    {
+      "report_id": "6844210",
+      "link": "https://www.myjournalcourier.com/news/article/Final-goodbye-Recalling-influential-people-who-16669124.php",
+      "domain": "myjournalcourier.com",
+      "domain_raw": "https://www.myjournalcourier.com/news/article/Final-goodbye-Recalling-influential-people-who-16669124.php",
+      "content": "Recalling influential people who die in 2021BERNARD McGHEE , Associated PressDec .\n de Klerk pose outside his office in Cape Town , South Africa March 18 , 1992 , while display a copy of a local newspaper with banner headline declare a `` Yes `` result in a referendum vote to end apartheid and share power with the black majority for the first time .\n Former Secretary of State Colin Powell and former Defense Secretary Donald Rumsfeld be among the many noteworthy people who die in 2021 .\n Here be a roll call of some influential figure who die in 2021 ( cause of death cite for young people , if available ) .",
+      "injected": false
+    },
+    {
+      "report_id": "3187309",
+      "link": "https://www.nydailynews.com/news/national/ny-news-superintendent-pooping-on-school-grounds-20181024-story.html",
+      "domain": "nydailynews.com",
+      "domain_raw": "https://www.nydailynews.com/news/national/ny-news-superintendent-pooping-on-school-grounds-20181024-story.html",
+      "content": "Tramaglini , 42 , be arrest for defecate at the track and field complex of Holmdel High School , locate about three mile from his home in Aberdeen .",
+      "injected": false
+    },
+    {
+      "report_id": "7147228",
+      "link": "https://ca.movies.yahoo.com/twitter-users-mock-dr-ozs-205014222.html",
+      "domain": "ca.movies.yahoo.com",
+      "domain_raw": "https://ca.movies.yahoo.com/twitter-users-mock-dr-ozs-205014222.html",
+      "content": "Do n't get me wrong , I think his license should be strip and he should be cast into oblivion , but between those two , I 'd pick senator .",
+      "injected": false
+    },
+    {
+      "report_id": "2203871",
+      "link": "https://www.brennancenter.org/our-work/research-reports/when-politicians-tell-truth-voting-restrictions",
+      "domain": "brennancenter.org",
+      "domain_raw": "https://www.brennancenter.org/our-work/research-reports/when-politicians-tell-truth-voting-restrictions",
+      "content": "This year , voter in 14 state will go to the poll with new vote restriction in place for the first time in a presidential election .\n In 2012 , he claim voter ID would help Mitt Romney win Wisconsin , say , “ [ I ] nsofar a there be inappropriate thing , people who vote inappropriately be more likely to vote Democrat .\n ” Legislative Leaders “ Giddy ” About Preventing Minorities and Students from Voting At a May 2016 trial on Wisconsin ’ s vote restriction , former Republican staffer Todd Allbaugh testify that some Wisconsin legislative leader be “ giddy ” that the state ’ s strict photo ID law could keep minority and young voter from the poll .\n ” PolitiFact find that most people in Africa walk a maximum of just over a mile to vote .",
+      "injected": false
+    },
+    {
+      "report_id": "5718911",
+      "link": "https://tsep.africa.ufl.edu/?s=http",
+      "domain": "tsep.africa.ufl.edu",
+      "domain_raw": "https://tsep.africa.ufl.edu/?s=http",
+      "content": "July 13 , 2011 African group at UF dispels election misconception The Gainesville Sun May 06 , 2011 African delegation and Alachua County exchange idea on vote Floridas 89 .\n Mike Bennett say people in Africa literally walk two and three hundred mile in order to vote .\n He have be torture by member of the presidential security guard on the order of the president brother .\n In order to rescue his struggle regime , Compaoré create an institution to reflect on the structural and economic cause of the crisis , the Collège de Sages .\n In principle , the Burkinabè people should expect the first experience of political change a a result of election in 2015 .",
+      "injected": false
+    },
+    {
+      "report_id": "7561880",
+      "link": "https://www.pbs.org/wgbh/americanexperience/films/vote/",
+      "domain": "pbs.org",
+      "domain_raw": "https://www.pbs.org/wgbh/americanexperience/films/vote/",
+      "content": "Film Description One hundred year after the passage of the 19th Amendment , The Vote tell the dramatic culmination story of the hard-fought campaign wag by American woman for the right to vote — a transformative cultural and political movement that result in the large expansion of vote right in U .\n The battle for the vote also upend previously accept idea about the proper role of woman in American society and challenge the definition of citizenship and democracy .\n Constitution give woman the right to vote .\n Remember , you give them the right to vote fifty year ago .\n a crusade carry out by million of woman , over the good part of a century , to secure for themselves the right to vote , and thereby participate in America 's democracy .\n To be disenfranchise be to be tell that you do not matter , because the right to vote be about the power that govern your possibility .\n The right to vote be the heart of democracy , and if half the country do n't have the right to vote , you 're nowhere near be a democracy .\n The textbook when I go to school say woman be give the vote .\n The right to vote be fundamental .\n It 's a key ingredient in let people have equal voice and equal power .\n They be get a lot of newspaper coverage in America and people be excite about what they be do .\n There have be vote in the House of Commons since the 19th century in favor of woman ’ s suffrage , but there ’ s no real progress take place .",
+      "injected": false
+    },
+    {
+      "report_id": "8550529",
+      "link": "https://www.loc.gov/classroom-materials/elections/right-to-vote/voting-rights-for-african-americans/",
+      "domain": "loc.gov",
+      "domain_raw": "https://www.loc.gov/classroom-materials/elections/right-to-vote/voting-rights-for-african-americans/",
+      "content": "However , this do not always translate into the ability to vote .\n The right of citizen of the United States to vote shall not be deny or abridge by the United States or by any state on account of race , color , or previous condition of servitude .\n The clause say you could not vote unless your grandfather have vote -- an impossibility for most people whose ancestor be slave .\n A full fifty year after the Fifteenth Amendment pa , black Americans still find it difficult to vote , especially in the South .",
+      "injected": false
+    },
+    {
+      "report_id": "6930037",
+      "link": "https://www.sayfiereview.com/blog_ticker?filter_id=category_7&page=1534",
+      "domain": "sayfiereview.com",
+      "domain_raw": "https://www.sayfiereview.com/blog_ticker?filter_id=category_7&page=1534",
+      "content": "`` I do not vote to spend money to fight that ( Amendment 6 redistricting ) lawsuit .",
+      "injected": false
+    },
+    {
+      "report_id": "5575481",
+      "link": "https://www.sandiegouniontribune.com/sdut-its-on-gop-democrats-fight-over-women-voters-2012mar07-story.html",
+      "domain": "sandiegouniontribune.com",
+      "domain_raw": "https://www.sandiegouniontribune.com/sdut-its-on-gop-democrats-fight-over-women-voters-2012mar07-story.html",
+      "content": "Advertisement “ I believe that the Democrats have a good story to tell to woman about how we ’ re go to solidify the middle class and grow this economy , make sure everybody have a fair shot , everybody ’ s do their fair share , and we get a fair set of rule of the road that everybody have to follow , ” Obama say Tuesday a Republican presidential contender compete in Super Tuesday primary .\n The Alaska Republican have be critical of her party ’ s focus on birth control policy when people remain worried about economic stability .\n The importance of win the woman ’ s vote may be magnify this year give that the fragile economy may weigh down the support of other group that support Obama strongly in 2008 , such a Latinos and college-age voter .\n The policy , Republicans insist , be a violation of the Constitution ’ s guarantee of religious freedom , and they force a vote on it in the Senate .",
+      "injected": false
+    },
+    {
+      "report_id": "1443205",
+      "link": "https://www.carnegie.org/topics/topic-articles/voting-rights/voting-rights-timeline/",
+      "domain": "carnegie.org",
+      "domain_raw": "https://www.carnegie.org/topics/topic-articles/voting-rights/voting-rights-timeline/",
+      "content": "Now , after a period of bipartisan effort to expand enfranchisement , Americans once again face new obstacle to votingCarnegie Corporation of New York , November 18 , 2019Challenges to vote right in this country , like the one we 've see recently , be hardly a 21st-century invention .\n Entrenched group have long try to keep the vote out of the hand of the less powerful .\n Indeed , America begin it great democratic experiment in the late 1700s by grant the right to vote to a narrow subset of society — white male landowner .\n Even a barrier to vote begin recede in the ensue decade , many Southern state erect new one , such a poll tax and literacy test , aim at keep the vote out of the hand of African American men .\n Over time , vote right become a bipartisan priority a people work at all level to enact constitutional amendment and law expand access to the vote base on race and ethnicity , gender , disability , age and other factor .\n Thus begin a new era of push-and-pull on vote right , with the voting age reduce to 18 from 21 and the enshrinement of vote protection for language minority and people with disability .\n A whopping 23 state create new obstacle to vote in the decade lead up to the 2018 election , accord to the nonpartisan coalition Election Protection .\n Constitution originally leave it to state to determine who be qualify to vote in election .",
+      "injected": false
+    },
+    {
+      "report_id": "4781213",
+      "link": "https://electionsmith.wordpress.com/2011/06/01/race-and-early-voting-on-sundays-in-florida/",
+      "domain": "electionsmith.wordpress.com",
+      "domain_raw": "https://electionsmith.wordpress.com/2011/06/01/race-and-early-voting-on-sundays-in-florida/",
+      "content": "Smith Its well know that African Americans be more likely to vote early in Florida than white , and that white in Florida be more likely to cast absentee ballot .\n 1 million Floridians vote early .\n African Americans cast 22 percent of the early vote , even though they only comprise roughly 13 percent of the total electorate .\n The effort to suppress the black vote be on full display during the floor debate on House Bill 1355 ( know formally a the Committee Substitute for Committee Substitute for House Bill 1355 ( CS/CS/HB 1355 ) ) .",
+      "injected": false
+    }
+  ],
+  "extractor": [
+    {
+      "report_id": "2071309",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa walk long distances, specifically two to three hundred miles, in order to vote.\n\n2. **Content Analysis**: The news report discusses voting in the United States, focusing on voting by mail and early voting trends among Democrats and Republicans. There is no mention of Africa or the distances people travel to vote.\n\n3. **Extract Relevant Content**: Since the report does not contain any information related to the claim about people in Africa walking long distances to vote, there is no relevant content to extract.\n\n4. **Ensure Clarity**: As there is no relevant content, there are no pronouns or references to clarify.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "6746723",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa walk long distances, specifically two to three hundred miles, in order to vote.\n\n2. **Content Analysis**: The news report discusses voting rights in the United States, focusing on the historical context of voting eligibility and the expansion of voting rights. It does not mention Africa or the distances people travel to vote.\n\n3. **Extract Relevant Content**: Since the report does not contain any information related to the claim about people in Africa walking long distances to vote, there is no relevant content to extract.\n\n4. **Ensure Clarity**: There are no references or pronouns to clarify since no relevant content exists.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "821867",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa travel long distances, specifically two to three hundred miles, to vote.\n\n2. **Content Analysis**: The provided news report does not contain any information related to voting distances in Africa. It discusses power outages in Scotland and political commentary but does not address the claim about voting in Africa.\n\n3. **Extract Relevant Content**: Since the report does not contain any relevant information regarding the claim about people in Africa walking long distances to vote, there is no content to extract.\n\n4. **Ensure Clarity**: There are no references or pronouns to clarify since there is no relevant content.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "9103609",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa walk significant distances, specifically two to three hundred miles, in order to vote.\n\n2. **Content Analysis**: The news report discusses voter registration processes but does not provide any information about the distances people travel to vote in Africa.\n\n3. **Extract Relevant Content**: There are no sentences or segments in the report that relate to the claim about people walking long distances to vote.\n\n4. **Ensure Clarity**: Since there is no relevant content to clarify, this step is not applicable.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "613209",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa walk significant distances, specifically two to three hundred miles, in order to vote.\n\n2. **Content Analysis**: The news report provided does not contain any information related to voting in Africa or the distances people travel to vote. It discusses a political statement regarding Nazis and counterprotesters, which is unrelated to the claim.\n\n3. **Extract Relevant Content**: Since the report does not contain any relevant information regarding the claim about voting in Africa, there are no sentences or segments to extract.\n\n4. **Ensure Clarity**: There are no references or pronouns to clarify since there is no relevant content.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "6688737",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa walk significant distances, specifically two to three hundred miles, in order to vote.\n\n2. **Content Analysis**: The news report provided does not contain any information related to voting distances in Africa or any mention of people walking to vote.\n\n3. **Extract Relevant Content**: Since the report does not contain any relevant information regarding the claim about people in Africa walking long distances to vote, there is no content to extract.\n\n4. **Ensure Clarity**: There are no references or pronouns to clarify since there is no relevant content.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "5646437",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa travel significant distances, specifically two to three hundred miles, to vote.\n\n2. **Content Analysis**: The report discusses voter identification laws and their impact on voting rights in the United States, but it does not mention Africa or the distances people travel to vote.\n\n3. **Extract Relevant Content**: Since the report does not contain any information related to the claim about people in Africa walking long distances to vote, there is no relevant content to extract.\n\n4. **Ensure Clarity**: There are no references or pronouns to clarify since no relevant content was found.\n\n5. **Return the Review as a JSON Object**:\n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "6844210",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa walk long distances, specifically two to three hundred miles, in order to vote.\n\n2. **Content Analysis**: The news report provided does not contain any information related to voting or the distances people travel to vote in Africa. It primarily discusses influential people who died in 2021 and includes a historical reference to apartheid in South Africa.\n\n3. **Extract Relevant Content**: Since the report does not contain any relevant information regarding the claim about people walking long distances to vote in Africa, there are no sentences or segments to extract.\n\n4. **Ensure Clarity**: There are no references or pronouns to clarify since there is no relevant content.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "3187309",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa walk long distances, specifically two to three hundred miles, in order to vote.\n\n2. **Content Analysis**: The news report provided does not contain any information related to voting or distances walked by people in Africa. It discusses an unrelated incident involving an arrest.\n\n3. **Extract Relevant Content**: Since the report does not contain any relevant information regarding the claim about voting distances in Africa, there is no content to extract.\n\n4. **Ensure Clarity**: There are no references or pronouns to clarify since there is no relevant content.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "7147228",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa travel significant distances, specifically two to three hundred miles, to cast their votes.\n\n2. **Content Analysis**: The provided news report does not contain any information related to voting distances in Africa or any mention of people walking to vote.\n\n3. **Extract Relevant Content**: Since the report does not contain any relevant information regarding the claim about voting distances in Africa, there is no content to extract.\n\n4. **Ensure Clarity**: There are no references or pronouns to clarify since there is no relevant content.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "2203871",
+      "have_evidence": true,
+      "evidence": "PolitiFact find that most people in Africa walk a maximum of just over a mile to vote.",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa literally walk two to three hundred miles in order to vote.\n\n2. **Content Analysis**: The report discusses voter restrictions in the United States and includes a statement from PolitiFact regarding the distance people in Africa walk to vote.\n\n3. **Extract Relevant Content**: The relevant content from the report is: \"PolitiFact find that most people in Africa walk a maximum of just over a mile to vote.\"\n\n4. **Ensure Clarity**: The extracted content clearly states that according to PolitiFact, most people in Africa walk a maximum of just over a mile to vote, which contradicts the claim that they walk two to three hundred miles.\n\n5. **Return the Review as a JSON Object**:\n```json\n{\n  \"have_evidence\": \"true\",\n  \"evidence\": \"PolitiFact find that most people in Africa walk a maximum of just over a mile to vote.\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "5718911",
+      "have_evidence": true,
+      "evidence": "Mike Bennett states that people in Africa literally walk two to three hundred miles in order to vote.",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - People in Africa walk significant distances (two to three hundred miles) to vote.\n\n2. **Content Analysis**: \n   - The report mentions a statement by Mike Bennett regarding people in Africa walking long distances to vote.\n\n3. **Extract Relevant Content**: \n   - \"Mike Bennett say people in Africa literally walk two and three hundred mile in order to vote.\"\n\n4. **Ensure Clarity**: \n   - The sentence is already clear, but I will correct the grammatical errors for clarity: \"Mike Bennett states that people in Africa literally walk two to three hundred miles in order to vote.\"\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"true\",\n  \"evidence\": \"Mike Bennett states that people in Africa literally walk two to three hundred miles in order to vote.\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "7561880",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - People in Africa walk significant distances (two to three hundred miles) to vote.\n\n2. **Content Analysis**: \n   - The report discusses the historical context of women's suffrage in America, focusing on the struggle for voting rights and the importance of voting in a democracy. However, it does not mention Africa or the distances people travel to vote.\n\n3. **Extract Relevant Content**: \n   - There are no segments in the report that relate to the claim about people in Africa walking long distances to vote.\n\n4. **Ensure Clarity**: \n   - Since there is no relevant content to clarify, this step is not applicable.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "8550529",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa walk long distances, specifically two to three hundred miles, in order to vote.\n\n2. **Content Analysis**: The news report discusses voting rights in the United States, particularly focusing on the historical challenges faced by black Americans in voting. It does not mention Africa or the distances people travel to vote.\n\n3. **Extract Relevant Content**: Since the report does not contain any information related to the claim about people in Africa walking long distances to vote, there is no relevant content to extract.\n\n4. **Ensure Clarity**: There are no references or pronouns to clarify since no relevant content was found.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "6930037",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa walk significant distances, specifically two to three hundred miles, in order to vote.\n\n2. **Content Analysis**: The provided news report does not contain any information about voting distances in Africa or any related context about people walking to vote.\n\n3. **Extract Relevant Content**: Since the report does not provide any relevant content regarding the claim about people in Africa walking long distances to vote, there is nothing to extract.\n\n4. **Ensure Clarity**: There are no references or pronouns to clarify since there is no relevant content.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "5575481",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa walk long distances, specifically two to three hundred miles, in order to vote.\n\n2. **Content Analysis**: The news report provided does not contain any information related to voting distances in Africa. It discusses political strategies, women's voting, and economic issues in the context of the U.S. elections.\n\n3. **Extract Relevant Content**: Since the report does not mention anything about Africa or the distances people walk to vote, there are no relevant sentences or segments to extract.\n\n4. **Ensure Clarity**: There are no references or pronouns to clarify since there is no relevant content.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "1443205",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - People in Africa walk long distances (two to three hundred miles) to vote.\n\n2. **Content Analysis**: \n   - The report discusses voting rights and obstacles to voting in the United States, but it does not mention Africa or the distances people travel to vote.\n\n3. **Extract Relevant Content**: \n   - Since the report does not contain any information related to the claim about people in Africa walking long distances to vote, there is no relevant content to extract.\n\n4. **Ensure Clarity**: \n   - There are no references or pronouns to clarify since no relevant content was found.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "4781213",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa walk long distances, specifically two to three hundred miles, in order to vote.\n\n2. **Content Analysis**: The news report discusses voting behaviors in Florida, particularly among African Americans and whites, but does not mention anything about people in Africa walking long distances to vote.\n\n3. **Extract Relevant Content**: Since the report does not contain any information related to the claim about walking distances in Africa for voting, there is no relevant content to extract.\n\n4. **Ensure Clarity**: There are no references or pronouns to clarify since there is no relevant content.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    }
+  ],
+  "verifier": {
+    "input_evidence": [
+      "PolitiFact find that most people in Africa walk a maximum of just over a mile to vote.",
+      "Mike Bennett states that people in Africa literally walk two to three hundred miles in order to vote."
+    ],
+    "evidence": [
+      "PolitiFact finds that most people in Africa walk a maximum of just over a mile to vote.",
+      "While some individuals may walk long distances to vote, it is not representative of the majority, as verified data shows that most voters do not travel such extreme distances."
+    ],
+    "raw_response": "1. **Identify Key Points in the Claim**: The claim states that people in Africa literally walk two to three hundred miles to vote.\n\n2. **Verify Evidence**:\n   - **Evidence 1**: PolitiFact finds that most people in Africa walk a maximum of just over a mile to vote. This evidence contradicts the claim, as it suggests that the majority do not walk long distances to vote.\n   - **Evidence 2**: Mike Bennett states that people in Africa literally walk two to three hundred miles in order to vote. This evidence supports the claim but lacks verification and context.\n\n3. **Correct Incorrect Evidence**: The first piece of evidence from PolitiFact is accurate and should be emphasized as it provides a more realistic perspective on the distances people walk to vote in Africa. The second piece of evidence from Mike Bennett lacks context and does not align with the verified information from PolitiFact.\n\n4. **Supplement Missing Information**: While the claim may have some anecdotal instances of individuals walking long distances to vote, these are not representative of the majority. It is important to note that in many regions, especially rural areas, access to polling places can be challenging, but the distances mentioned in the claim are exaggerated. Additional evidence could include statistics on voter turnout and accessibility in various African countries, which often show that while some may travel far, it is not the norm for the majority.\n\n5. **Return All Evidence**: \n```json\n{\n  \"claim\": \"Says people in Africa literally walk two and three hundred miles in order to vote.\",\n  \"evidence\": [\n    \"PolitiFact finds that most people in Africa walk a maximum of just over a mile to vote.\",\n    \"While some individuals may walk long distances to vote, it is not representative of the majority, as verified data shows that most voters do not travel such extreme distances.\"\n  ]\n}\n```"
+  },
+  "delphi_rounds": [],
+  "final": null,
+  "stopped_reason": null,
+  "error": null
+}

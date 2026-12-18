@@ -1,0 +1,161 @@
+{
+  "schema_version": "huu-cache-v1",
+  "dataset": "LIAR-RAW",
+  "split": "test",
+  "claim_id": "1450",
+  "event_id": "1450.json",
+  "claim": "Says a prank phone call caused 400 children to be taken from their parents... without warrant.",
+  "gold": "half-true",
+  "raw_label": "half-true",
+  "explain": "And the detention of the children happened after state authorities were called by the shelter that fielded a call from Colorado that may have been a hoax — though no authority has proved the call was a prank. Significantly, the removal of children didn’t solely occur because of the call, as Crimmins said. The children were taken temporarily based on what investigators saw upon the raid.",
+  "label_space": [
+    "pants-fire",
+    "false",
+    "barely-true",
+    "half-true",
+    "mostly-true",
+    "true"
+  ],
+  "max_rounds": 4,
+  "language": "en",
+  "llm": {
+    "model": "gpt-4o-mini",
+    "temperature": 0.0,
+    "max_report_chars": 12000
+  },
+  "reports": [
+    {
+      "report_id": "9873084",
+      "link": "https://abcnews.go.com/US/la-man-arrested-swatting-incident-led-police-killing/story?id=52057251",
+      "domain": "abcnews.go.com",
+      "domain_raw": "https://abcnews.go.com/US/la-man-arrested-swatting-incident-led-police-killing/story?id=52057251",
+      "content": "Alleged prank swat call turn deadly with fatal police shoot of man in Kansas - ABC News .",
+      "injected": false
+    },
+    {
+      "report_id": "1895820",
+      "link": "https://www.consumer.ftc.gov/blog/2017/08/phantom-debt-collectors-impersonate-law-firms?page=1",
+      "domain": "consumer.ftc.gov",
+      "domain_raw": "https://www.consumer.ftc.gov/blog/2017/08/phantom-debt-collectors-impersonate-law-firms?page=1",
+      "content": "In a case announce today , the FTC say a debt collection operation in Charlotte , NC pretend to be lawyer .\n The FTC say the “ collector ” use a variety of name to make people think they be deal with a law firm .\n The caller use this information to convince people that the call be legitimate .\n In truth , the FTC say , the defendant pressured people into pay debt they never owe .\n If a debt collector call about a debt .\n ask for a write proof that say how much money you owe and to who , and what to do if you don ’ t think you owe the money .\n By law , debt collector have to send you a write document , call a validation notice , within five day after they first contact you .\n If you , or someone you know , have get a suspicious debt collection call , report it to the FTC .\n he say he would call me back to make arrangement .\n i call the number back and it have an answering service mailbox .\n I finally contact ACE Express in reference to this call and be tell that there be no Arbitrary action on my acct and that ACE do not take legal action nor get court legal action for me to make payment .\n And do they have a right to have my SSN and information and order an investigation and take legal action on my acct and against my # SSN .",
+      "injected": false
+    },
+    {
+      "report_id": "6488184",
+      "link": "https://www.bbc.com/news/technology-39783670",
+      "domain": "bbc.com",
+      "domain_raw": "https://www.bbc.com/news/technology-39783670",
+      "content": "`` We do do prank , but most of the time the kid know about them and they be plan , `` Mrs Martin tell the US television show , add that some of the content be real , but some be act .",
+      "injected": false
+    },
+    {
+      "report_id": "4628976",
+      "link": "https://www.nwahomepage.com/news/fort-smith-man-sues-local-law-enforcement-for-an-arrest-he-calls-retaliatory/",
+      "domain": "nwahomepage.com",
+      "domain_raw": "https://www.nwahomepage.com/news/fort-smith-man-sues-local-law-enforcement-for-an-arrest-he-calls-retaliatory/",
+      "content": "Charges he say , be make up .\n The Fort Smith man be take to jail in Benton County for three felony .\n This give police cause for take the truck because the vehicle ID do not match the vehicle description .\n This arrest be retaliatory because of the video , say Francis in his opinion .",
+      "injected": false
+    },
+    {
+      "report_id": "6732267",
+      "link": "https://www.sandiegouniontribune.com/news/watchdog/sdut-dumanis-unreported-meals-complaint-2014may06-htmlstory.html",
+      "domain": "sandiegouniontribune.com",
+      "domain_raw": "https://www.sandiegouniontribune.com/news/watchdog/sdut-dumanis-unreported-meals-complaint-2014may06-htmlstory.html",
+      "content": "Others say Dumanis didn ’ t show up or drop by only briefly .\n Dumanis , who be be challenge by Brewer and former prosecutor Terri Wyatt in her bid for a fourth term , say through an aide that she be unaware of any omission on state filing and would fully cooperate with the Fair Political Practices Commission .\n “ We ’ ll do whatever the FPPC asks of u to resolve it , ” campaign spokeswoman Jennifer Tierney say .\n “ We look at it to see if it have merit , then if it have merit we open an investigation , ” spokesman Jay Wierenga say .",
+      "injected": false
+    },
+    {
+      "report_id": "1807135",
+      "link": "https://www.texasattorneygeneral.gov/child-support/child-support-enforcement/child-support-evaders",
+      "domain": "texasattorneygeneral.gov",
+      "domain_raw": "https://www.texasattorneygeneral.gov/child-support/child-support-enforcement/child-support-evaders",
+      "content": "2019 Legislative Session Update for Victims and Service Providers Compensation Portal Updates Crime Victims Compensation Portal Services for Crime Victims Crime Victims Compensation Program Information for Crime Victim Advocates Service Providers The Office of the Attorney General ’ s Child Support Evader Program seek tip from the public to locate parent who be avoid their court-ordered obligation to support their child .\n The Office of the Attorney General be require by law to publicly identify those parent who be delinquent in the payment of their child support and meet the condition below .",
+      "injected": false
+    },
+    {
+      "report_id": "632683",
+      "link": "https://www.latimes.com/local/lanow/la-me-ln-swatting-kansas-lapd-arrest-20180102-story.html",
+      "domain": "latimes.com",
+      "domain_raw": "https://www.latimes.com/local/lanow/la-me-ln-swatting-kansas-lapd-arrest-20180102-story.html",
+      "content": "Suspect in deadly swat call in Kansas hold without bail in Los Angeles - Los Angeles Times .",
+      "injected": false
+    },
+    {
+      "report_id": "4704781",
+      "link": "https://en.wikipedia.org/wiki/Columbine_High_School_massacre",
+      "domain": "en.wikipedia.org",
+      "domain_raw": "https://en.wikipedia.org/wiki/Columbine_High_School_massacre",
+      "content": "USA Today say the attack be `` plan a a grand , if badly implement , terrorist bombing .\n 14 The mascot of Columbine High School ( CHS ) be the Rebels , and they call the sneak out `` Rebel Missions `` .\n Thirty minute before the attack , they make a final video say goodbye and apologize to their friend and family .\n 52 When an economics class have Harris make an ad for a business , he and Klebold make a video call Hitmen for Hire on December 8 , 1998 , which be release in February 2004 .\n On it Harris say `` It be less than nine hour now , `` place the recording at some time around 2 .\n He go on to say `` People will die because of me `` and `` It will be a day that will be remember forever .\n 75 These include pipe bomb , carbon dioxide cartridges fill with gunpowder ( call `` cricket `` 76 ) , Molotov cocktail , and propane tank convert to bomb .\n Castaldo think it be no more than a crude senior prank .\n He come up to Lance Kirklin , who be already wound and lie on the ground , weakly call for help .\n Klebold say , `` Sure .\n 112 Graves remembers Klebold say , `` Sorry , dude .",
+      "injected": false
+    }
+  ],
+  "extractor": [
+    {
+      "report_id": "9873084",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - A prank phone call is involved.\n   - The prank call resulted in 400 children being taken from their parents.\n   - The action was taken without a warrant.\n\n2. **Content Analysis**: \n   - The report mentions a \"prank swat call\" and a police shooting, but it does not provide specific details about children being taken from their parents or the circumstances surrounding it.\n\n3. **Extract Relevant Content**: \n   - Since the report does not contain any information about 400 children being taken from their parents or any mention of warrants, there is no relevant content to extract.\n\n4. **Ensure Clarity**: \n   - There are no references or pronouns to clarify since no relevant content was found.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "1895820",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - A prank phone call led to the removal of 400 children from their parents.\n   - This action was taken without a warrant.\n\n2. **Content Analysis**: \n   - The news report discusses a debt collection operation and fraudulent practices but does not mention anything about children being taken from parents or any related legal actions involving children.\n\n3. **Extract Relevant Content**: \n   - There are no segments in the report that relate to the claim about children being taken from their parents due to a prank phone call.\n\n4. **Ensure Clarity**: \n   - Since there is no relevant content, there are no pronouns or references to clarify.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "6488184",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - A prank phone call occurred.\n   - This prank phone call resulted in 400 children being taken from their parents.\n   - The removal of the children was done without a warrant.\n\n2. **Content Analysis**: \n   - The report mentions prank calls and indicates that some content is real while some is acted. However, it does not provide specific information about the consequences of a prank call leading to the removal of children.\n\n3. **Extract Relevant Content**: \n   - The relevant content from the report is: \"We do do prank, but most of the time the kid know about them and they be plan,\" Mrs. Martin tells the US television show, adding that some of the content be real, but some be act.\n\n4. **Ensure Clarity**: \n   - The extracted content does not directly address the claim about the removal of children or the lack of a warrant. It discusses the nature of prank calls but does not provide evidence related to the consequences mentioned in the claim.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "4628976",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that a prank phone call resulted in 400 children being taken from their parents without a warrant.\n\n2. **Content Analysis**: The news report provided does not contain any information about a prank phone call, children being taken from parents, or any mention of warrants. The content primarily discusses an arrest and a vehicle-related issue.\n\n3. **Extract Relevant Content**: Since the report does not contain any relevant information regarding the claim, there are no sentences or segments to extract.\n\n4. **Ensure Clarity**: There are no references or pronouns to clarify since there is no relevant content.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "6732267",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that a prank phone call led to the removal of 400 children from their parents without a warrant.\n\n2. **Content Analysis**: The provided news report does not mention anything about a prank phone call, the removal of children, or any related legal actions. It primarily discusses a political figure, Dumanis, and her campaign situation.\n\n3. **Extract Relevant Content**: Since the report does not contain any information related to the claim about the prank phone call or the removal of children, there is no relevant content to extract.\n\n4. **Ensure Clarity**: There are no references or pronouns in the report that relate to the claim about the prank phone call and the removal of children.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "1807135",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: The claim states that a prank phone call led to the removal of 400 children from their parents without a warrant.\n\n2. **Content Analysis**: The provided news report discusses various topics related to crime victims and child support but does not mention anything about a prank phone call or the removal of children from their parents.\n\n3. **Extract Relevant Content**: Since the report does not contain any information related to the claim about a prank phone call causing the removal of children, there is no relevant content to extract.\n\n4. **Ensure Clarity**: There are no references or pronouns to clarify since no relevant content was found.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "632683",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - A prank phone call is involved.\n   - The prank call resulted in 400 children being taken from their parents.\n   - The removal of children occurred without a warrant.\n\n2. **Content Analysis**: \n   - The report mentions a \"deadly swat call\" which suggests a prank call led to a significant law enforcement response. However, it does not specify the number of children involved or whether they were taken without a warrant.\n\n3. **Extract Relevant Content**: \n   - The report does not provide specific evidence regarding the claim about 400 children being taken from their parents without a warrant. It primarily discusses the suspect and the legal consequences of the prank call.\n\n4. **Ensure Clarity**: \n   - Since the report does not contain relevant information regarding the claim, there are no pronouns or references to clarify.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "4704781",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - A prank phone call led to the removal of 400 children from their parents.\n   - This action was taken without a warrant.\n\n2. **Content Analysis**: \n   - The report discusses a terrorist attack and various actions taken by individuals involved, but there is no mention of a prank phone call or the removal of children from their parents.\n\n3. **Extract Relevant Content**: \n   - There are no sentences or segments in the report that relate to the claim about a prank phone call causing the removal of children.\n\n4. **Ensure Clarity**: \n   - Since there is no relevant content to clarify, this step is not applicable.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    }
+  ],
+  "verifier": {
+    "input_evidence": [],
+    "evidence": [
+      "No evidence provided to support the claim."
+    ],
+    "raw_response": "1. **Identify Key Points in the Claim**: The claim states that a prank phone call resulted in 400 children being taken from their parents without a warrant.\n\n2. **Verify Evidence**: There is no evidence provided to support the claim. Therefore, there is nothing to verify against verified and widely accepted facts.\n\n3. **Correct Incorrect Evidence**: Since there is no evidence provided, there is nothing to correct.\n\n4. **Supplement Missing Information**: Given that the claim is significant and involves the removal of children, it is essential to provide context. Generally, the removal of children from their parents typically requires legal justification, such as a warrant or evidence of immediate danger. If a prank phone call led to such an event, it would likely be a serious issue involving law enforcement and child protective services. However, without specific evidence or documented cases, it is difficult to substantiate the claim.\n\n5. **Return All Evidence**: Since there is no evidence provided, I will present the claim along with a note indicating the lack of evidence.\n\n```json\n{\n  \"claim\": \"Says a prank phone call caused 400 children to be taken from their parents... without warrant.\",\n  \"evidence\": [\"No evidence provided to support the claim.\"]\n}\n```"
+  },
+  "delphi_rounds": [],
+  "final": null,
+  "stopped_reason": null,
+  "error": null
+}

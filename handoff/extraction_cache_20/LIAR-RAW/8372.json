@@ -1,0 +1,298 @@
+{
+  "schema_version": "huu-cache-v1",
+  "dataset": "LIAR-RAW",
+  "split": "test",
+  "claim_id": "8372",
+  "event_id": "8372.json",
+  "claim": "Any state tax law has to start in the House and the renewal of the state hospital bed tax this year started in the Senate, which is unconstitutional.",
+  "gold": "barely-true",
+  "raw_label": "barely-true",
+  "explain": "The mayor and gubernatorial candidate is correct that tax laws must begin in the House of Representatives. But because the bill called for a state agency -- and not lawmakers -- to levy the fee, a legislative law opinion deemed the approval process acceptable. Also, challenges to the bill’s constitutionality would be difficult because the Georgia Supreme Court has not overturned legislation that has been duly passed by both houses and signed into law. Pennington and others may not agree with the process, or how the hospital levy is classified, but the law appears not to be on their side.",
+  "label_space": [
+    "pants-fire",
+    "false",
+    "barely-true",
+    "half-true",
+    "mostly-true",
+    "true"
+  ],
+  "max_rounds": 4,
+  "language": "en",
+  "llm": {
+    "model": "gpt-4o-mini",
+    "temperature": 0.0,
+    "max_report_chars": 12000
+  },
+  "reports": [
+    {
+      "report_id": "9024711",
+      "link": "https://apps.legislature.ky.gov/publicservices/pio/release.html",
+      "domain": "apps.legislature.ky.gov",
+      "domain_raw": "https://apps.legislature.ky.gov/publicservices/pio/release.html",
+      "content": "Nemes , R-Shepherdsville , ask a question about an electric vehicle tax during Monday 's Interim Joint Committee on Local Government meeting .\n One of those change include establish an electric vehicle tax or fee .\n Thirty state , include all of our neighbor , have already institute an electric vehicle fee .\n Hampton also note that many of the state that have implement electric vehicle fee share the revenue with county government .\n KACo report that nearly 40 % of county road be in need of moderate to significant repair , and that county government own and maintain half of the road in the state .\n Currently , county only receive a portion of the motor fuel tax fund from the state to fund their own road department .\n Hampton say while electric vehicle account for less than 1 % of vehicle in Kentucky , and the initial revenue from an electric vehicle tax would be small , that number be expect to grow .\n Nemes , R-Shepherdsville , ask if there have be a discussion about not establish a separate electric vehicle tax and implementing just one usage tax instead .\n Monday , no bill relate to an electric vehicle tax or fee have be pre-filed by any lawmaker .\n Kentucky would not be the first state to implement this type of law , Tipton say .\n org , 24 state have adopt this type of legislation , include Tennessee , Virginia and Indiana .",
+      "injected": false
+    },
+    {
+      "report_id": "2922908",
+      "link": "https://www.parliament.vic.gov.au/publications/research-papers/download/36-research-papers/13962-emergency-powers-public-health-and-covid-19",
+      "domain": "parliament.vic.gov.au",
+      "domain_raw": "https://www.parliament.vic.gov.au/publications/research-papers/download/36-research-papers/13962-emergency-powers-public-health-and-covid-19",
+      "content": "Home > Publications & Research > Research Papers > Emergency Powers , Public Health and COVID-19 Publications & ResearchHouse document ( agenda and minute ) Questions DatabaseGuide to Presenting PetitionsStatisticsAnnual ReportsCommittee ReportsParliamentary Papers DatabaseResearch PapersResearch PapersCC LicenceFact SheetsRegister of Members InterestsMembers ’ Allowances and Budget ReportsPublic Interest Disclosures Introduction On 5 January 2020 , the World Health Organization ( WHO ) notify member state that an outbreak of pneumonia of unknown cause have be identify in Wuhan City , China .\n [ footnote 2 ] This outbreak , together with the WHO 's declaration , set off a chain reaction a Australia 's federal , state and territory government implement emergency plan to combat the spread of the virus .\n 20 bushfire season , when a 'state of disaster ' be declare in Victoria for the first time under the state 's Emergency Management Acts .\n [ footnote 7 ] At that time , Prime Minister Scott Morrison also call for Commonwealth capacity to declare a generalised national state of emergency .\n [ footnote 8 ] The exercise of special power under the state ' Public Health Acts and the federal Biosecurity Act during COVID-19 have now far test tension that legal expert have long identify a inherent to emergency law , and it impact on the distribution of power across the Australian federation .\n Most modern democracy have a range of special power available to respond to emergency that threaten safety , property or the integrity of the state .\n Invoking these power set aside the normal working of legislative and executive power establish by a state 's constitution and concentrate broad regulation-making power in an official within the executive government .\n 2 Emergency power and democracy As emergency law suspend aspect of the normal distribution of constitutional power , it be a highly contested component of Australia 's legislative system .\n Emergency law gain democratic legitimacy because they be provide for by legislation create through the ordinary law-making process carry out by elected representative .\n Not only do emergency power enable the state to act outside the constitutional norm that give force to the legislation provide such power , but to act outside constitutional norm that grind the very legitimacy of the state .",
+      "injected": false
+    },
+    {
+      "report_id": "2099507",
+      "link": "https://statutes.capitol.texas.gov/docs/GV/htm/GV.403.htm",
+      "domain": "statutes.capitol.texas.gov",
+      "domain_raw": "https://statutes.capitol.texas.gov/docs/GV/htm/GV.403.htm",
+      "content": "( a ) In any state statute , `` comptroller `` mean the comptroller of public account of the State of Texas .\n ( 2 ) `` Dedicated revenue `` mean revenue set aside by law for a particular purpose or entity .\n ( 4 ) `` Special fund `` mean a fund , other than the general revenue fund , that be establish by law for a particular purpose or entity .\n ( b ) If the comptroller intentionally neglect or refuse to perform a duty of the office of comptroller , the comptroller be liable to the state for a penalty of not less than $ 100 nor more than $ 1,000 for each day of the neglect or refusal .\n ( c ) The attorney general , by suit in the name of the state , shall recover penalty provide by this chapter .\n ( 1 ) perform the duty of the comptroller when the comptroller be unavoidably absent or be incapable of discharge those duty ; ( 2 ) act a comptroller if the office of comptroller becomes vacant until a comptroller be appoint and qualify ; and ( 3 ) under the comptroller 's direction , supervise the keep of the book , record , and account of the office and perform other duty require by law or the comptroller .\n On request of a house or committee of the legislature , the comptroller shall exhibit for the house 's or committee 's examination any book , paper , voucher , or other matter relate to the office .\n The state shall pay the expense necessary and incidental to the execution of the bond .",
+      "injected": false
+    },
+    {
+      "report_id": "7203615",
+      "link": "https://www.finance.senate.gov/about/history",
+      "domain": "finance.senate.gov",
+      "domain_raw": "https://www.finance.senate.gov/about/history",
+      "content": "Back to Top The Committees Early Years ( 18171861 ) While the Select Committee on Finance and an ( sic ) Uniform National Currency have pass the Tariff Act of 1816 , it would be year before it successor could claim full jurisdiction over tariff legislation .\n But every attempt to refer tariff bill to the Finance Committee fail , a more parochial concern over protect the industry of particular Senators state result in the Senate refer legislation to the Commerce and Manufacturers Committee .\n Congress pass the bill , and President Jackson sign it into law .\n The new law calm the sectional tension that the tariff issue have raise .\n President Jackson order the Secretary of the Treasury to remove all Federally-held deposit from the bank and to distribute them to individual state bank .\n During this special session , the Committee first address the issue of an income tax to fund the war .\n With the leadership of Senator Furnifold Simmons of Rhode Island , the Committee change the direct tax in the bill to income tax .\n The income tax provision survive the Senate floor and conference with the House to be sign into law .\n But Treasury Secretary Salmon Chase refuse to administer the new tax , hop that loan and tariff would be enough to support the war effort .\n Meanwhile , state bank be refuse to buy government security .\n Congress pass the measure , and President Lincoln sign it into law .",
+      "injected": false
+    },
+    {
+      "report_id": "2432285",
+      "link": "https://www.ourcommons.ca/documentviewer/en/house/latest/hansard",
+      "domain": "ourcommons.ca",
+      "domain_raw": "https://www.ourcommons.ca/documentviewer/en/house/latest/hansard",
+      "content": "Those quality have sustain Egmont over many year and have also build a deep sense that hard work will help to overcome any challenge .\n He serve for 16 year a a member of Parliament in our community and later two term a mayor of the City of Cornwall .\n How can we help people if they can not afford a house or rent ? .\n The median price for a house in the city of Toronto go up 33 % last year alone .\n Just today RE/MAX have state that housing price be go to rise another 10 % in 2022 , and the reason , accord to it , be “ the ongoing housing supply shortage .\n Why do the Prime Minister not have a plan to get house build ? .\n the Conservatives do nothing on housing , which be why we step up in 2017 with a national housing strategy , and be step up now with four billion dollar for municipality to invest and to accelerate the construction of new housing supply , which contrast with the Conservatives ' approach , which be to give massive tax break to wealthy landlord to help them sell their building .\n Speaker , the Prime Minister like to go back in time to a Conservative government , back when there be a balanced budget and low tax , and when Canadians be not fall behind in their monthly payment .\n I would therefore ask him to start over so we can all hear his response .",
+      "injected": false
+    },
+    {
+      "report_id": "8889461",
+      "link": "https://guides.loc.gov/this-month-in-business-history/april/tax-day",
+      "domain": "guides.loc.gov",
+      "domain_raw": "https://guides.loc.gov/this-month-in-business-history/april/tax-day",
+      "content": "If , in the midst of sort receipt and study the late change in the US income tax law , you suddenly wonder `` What be the origin of this annual ritual in the week lead up to April 15th ? `` .\n The origin of the income tax on individual be generally cite a the passage of the 16th Amendment , pa by Congress on July 2 , 1909 , and ratify February 3 , 1913 .\n During the Civil War Congress pass the Revenue Act of 1861 which include a tax on personal income to help pay war expense but the tax be repeal ten year later .\n However , in 1894 Congress enact a flat rate Federal income tax , which be rule unconstitutional the following year by the U .\n Supreme Court because it be a direct tax not apportion accord to the population of each state .",
+      "injected": false
+    },
+    {
+      "report_id": "9374605",
+      "link": "https://taxfoundation.org/2021-state-tax-changes/",
+      "domain": "taxfoundation.org",
+      "domain_raw": "https://taxfoundation.org/2021-state-tax-changes/",
+      "content": "Ways to Give About Us The Tax Foundation be the nation ’ s lead independent tax policy nonprofit .\n Since 1937 , our principled research , insightful analysis , and engage expert have inform smart tax policy at the federal , state , and global level .\n to improve life through tax policy that lead to great economic growth and opportunity .\n Reforming the UK Tax System Opportunities for Pro-Growth Tax Reform in Austria Country Proposals EU Tax Proposals International Proposals Explore Tax Data by Country Sources of Government Revenue Insights into the Tax Systems of Scandinavian Countries International Tax Competitiveness Index Corporate Tax Rates around the World Tax Burden on Labor Consumption Tax Policies Net Operating Loss Policies Capital Cost Recovery Anti-Base Erosion Provisions and Territorial Tax Systems Tax Treatment of Stock and Retirement Accounts Sales and Use Tax Changes Property and Wealth Tax Changes Tobacco , Vapor , and Marijuana Tax Changes Transportation Tax Changes Miscellaneous Excise Tax Changes Other Tax Changes Retroactive Tax Changes Adopted in 2020 Key Findings Twenty-six state and the District of Columbia have notable tax change take effect .\n Arkansas and Iowa reduce their corporate income tax rate and make other substantive change to their corporate income tax base .\n Arizona and New Mexico increase their top marginal individual income tax rate by add another bracket .\n Arkansas reduce it top marginal individual income tax rate by eliminate the top income tax bracket .\n Tennessee join seven other state that do not levy any individual income tax .\n The Hall Tax , which previously tax interest and dividend income but not wage income , have be completely phase out .\n Arizona and Illinois make change to their economic nexus law govern sale and use tax collection requirement for remote seller .\n Connecticut , Vermont , and the District of Columbia will see adjustment to their estate tax exemption and/or rate this year .",
+      "injected": false
+    },
+    {
+      "report_id": "9640392",
+      "link": "https://www2.juridicas.unam.mx/constitucion-reordenada-consolidada/en/vigente",
+      "domain": "www2.juridicas.unam.mx",
+      "domain_raw": "https://www2.juridicas.unam.mx/constitucion-reordenada-consolidada/en/vigente",
+      "content": "As a consequence , the State must prevent , investigate , penalize and rectify violation to Human Rights , accord to the law .\n Every individual who be consider a a slave at a foreign country shall be free and protect under the law by just enter the country .\n States ’ and Federal District ’ s constitution and law must recognize indigenous people and community , take into account the general principle establish in the previous paragraph , as well a ethnic-linguistic and land settlement criterion .\n The law shall establish the way in which judge and court will validate the aforementioned regulation .\n Elect , in accordance with their traditional rule , procedure and custom , their authority or representative to exercise their own form of internal government , guarantee the right to vote and be vote of indigenous woman and men under equitable condition ; as well a to guarantee the access to public office or elect position to those citizen that have be elect or designate within a framework that respect the federal pact and the sovereignty of the state .\n The foregoing right shall be exercise respect the form of property ownership and land possession establish in this Constitution and in the law on the matter as well a respect third party ’ right .\n The constitution and law of the States shall recognize and regulate these right in the municipality , with the purpose of strengthen indigenous people ’ participation and political representation , in accordance with their tradition and regulation .\n The constitution and law of the States and the Federal District shall establish those element of self-determination and autonomy that may best express the condition and aspiration of indigenous people in each State , as well a the rule , accord to which indigenous community will be define a public interest entity .\n Also , the authority must establish a scholarship system for indigenous student at all grade , as well a define and carry out regional educational program , accord to indigenous people ’ cultural heritage and opinion , and accord to the law .\n Also , authority be oblige to develop the condition require so that indigenous people and community may acquire , operate and manage medium , in accordance with the law .",
+      "injected": false
+    },
+    {
+      "report_id": "6573151",
+      "link": "https://malegislature.gov/Budget/FY2015/FinalBudget",
+      "domain": "malegislature.gov",
+      "domain_raw": "https://malegislature.gov/Budget/FY2015/FinalBudget",
+      "content": "Following any legislative override to the Governor 's action , the budget be finalize and be commonly refer to a the `` General Appropriations Act `` for the upcoming fiscal year .\n Final Budget Acts ( 2014 ) AN ACT MAKING APPROPRIATIONS FOR THE FISCAL YEAR 2015 FOR THE MAINTENANCE OF THE DEPARTMENTS , BOARDS , COMMISSIONS , INSTITUTIONS AND CERTAIN ACTIVITIES OF THE COMMONWEALTH , FOR INTEREST , SINKING FUND AND SERIAL BOND REQUIREMENTS AND FOR CERTAIN PERMANENT IMPROVEMENTS Whereas , The deferred operation of this act would tend to defeat it purpose , which be immediately to make appropriation for the fiscal year begin July1 , 2014 , and to make certain change in law , each of which be immediately necessary or appropriate to effectuate say appropriation or for other important public purpose , therefore it be hereby declare to be an emergency law , necessary for the immediate preservation of the public convenience .\n To provide for the operation of the several department , board , commission and institution of the commonwealth and other service of the commonwealth , and for certain permanent improvement and to meet certain requirement of law , the sum set forth in section 2 , 2B , 2D , 2E and 3 , for the several purpose and subject to the condition specify in section 2 , 2B , 2D , 2E and 3 , be hereby appropriate from the General Fund unless specifically designate otherwise , subject to the provision of law regulate the disbursement of public fund and the approval thereof for the fiscal year end June 30 , 2015 .\n All official and employee of an agency , board , department , commission or division receive monies under this act shall take affirmative step to ensure equality of opportunity in the internal affair of state government , as well a in their relation with the public , include those person and organization do business with the commonwealth .\n The comptroller shall keep a distinct account of actual receipt from each such source by each such fund to furnish the executive office for administration and finance and the house and senate committee on way and mean with quarterly statement compare such receipt with the project receipt set forth herein and to include a full statement compare such actual and project receipt in the annual report for say fiscal year pursuant to section 12 of chapter 7A of the General Laws .",
+      "injected": false
+    },
+    {
+      "report_id": "1841953",
+      "link": "https://www.ncsl.org/research/health/health-provider-and-industry-state-taxes-and-fees.aspx",
+      "domain": "ncsl.org",
+      "domain_raw": "https://www.ncsl.org/research/health/health-provider-and-industry-state-taxes-and-fees.aspx",
+      "content": "State provider tax generate billion of dollar in revenue each year .\n In almost all state , the policy decision tie to these tax affect health policy as well a fiscal policy .\n In particular , the rate of taxation and the allocation or earmarking of the revenue can have far-reaching impact on state health program and on overall state budget .\n Many recent legislative proposal for state health coverage expansion or reform may rely on or reference use of these tax .\n The information below integrates fiscal statute and revenue figure with health program information to assist state policymakers in understanding and evaluate both area .\n For FY 2016-2018 , the number of state with some type of Medicaid-related provider or insurer tax or fee have remain stable at 49 state and D .\n The single state not use provider tax be Alaska .\n By comparison , just 21 state use these in FY 2003 ; 41 state in FY 2006 , and 43 state and DC by the end of FY 2007 .\n 3,4 NCSL 's Fiscal Affairs staff release survey result in 2009-2014 that provide helpful snapshot of change in tax and fee relate to health care .\n Use this Table ( PDF format , p 47 ) for a 2018 50-state snapshot of Provider tax implementation and change .\n ( Updated 10/19/2017 ) In general , a `` provider tax , ” sometimes term a `` fee `` or `` assessment , `` be a state law that authorize collect revenue from specified category of provider .\n In most state , it be use a a mechanism to generate new in-state fund and match them with federal fund so that the state get additional federal Medicaid dollar .\n 2B States can use that revenue to increase payment to provider for service to Medicaid patient but those payment must be consistent with the hold harmless rule at 1903 ( w ) which state that payment can not guarantee repayment of a tax directly or indirectly .",
+      "injected": false
+    },
+    {
+      "report_id": "1925243",
+      "link": "https://www.azleg.gov/bills/",
+      "domain": "azleg.gov",
+      "domain_raw": "https://www.azleg.gov/bills/",
+      "content": "HCR2007right to work ; repealHCR2008vaping ; feminine hygiene ; tax ; exemptionHCR2009hardrock mining ; supportingHCR2010ratification ; equal right amendment .\n HCR2016initiatives ; supermajority vote requirementHCR2017automatic termination ; state of emergency .\n HCR2018public program ; citizen ; repealHCR2019English language education ; requirementsHCR2020lieutenant governor ; joint candidacyHCR2021electoral college ; supportingHCR2022Fisher house ; service member ; supportingHCR2023elections ; state authority ; infringement ; oppositionHCR2024medical marijuana ; mental health ; researchHCR2025school district ; expenditure limit ; authorization .\n HJR2001private property ; sale ; veteran administrationHM2001military sexual assault ; service membersHR2001support reentry ; second chancesHR2002Semele massacre ; Assyrian martyr dayHR2003forests ; proper managementHR2004suspended student ; virtual education ; supportHR2005golden rule dayHR2006Mark Finchem ; expulsionHR2007COVID-19 memorial dayHR2008Carly Verbeke ; death resolutionHR2009Albert Hale ; death resolutionHR2010Charlene Powers-Broadbent ; death resolutionHR2011Robert Cannell ; death resolutionHR2012Jim Carruthers ; death resolutionHR2013Sue Ellen Allen ; death resolutionHR2014Larry `` Lucky `` Chesley ; death resolutionHR2015Bob Costello ; death resolutionHR2016supporting funding ; water conservationHR2017Tommie Rae Martin ; death resolutionHouse Bills HB2001 to HB2050Bill NumberShort / NOW TitleHB2002technical correction ; seller ; disclosureHB2003military justice ; technical correctionHB2004technical correction ; tax debt ; enforcementHB2005education ; federal fund ; technical correction ( NOW .\n public work contract ; prohibit requirement ) HB2015appropriations ; preschool development grantsHB2016child care assistance ; education ; trainingHB2017appropriation ; STEM ; learn ; workforce developmentHB2018schools ; audit ; financial record ; budgetsHB2019CTEDs ; district govern board ; electionsHB2020schools ; child care ; reduce feesHB2021college course credit ; dual enrollmentHB2022schools ; resource ; service ; consolidation grantsHB2023schools ; employee ; employment ; disciplineHB2024CTEDs ; internship ; fundingHB2025delinquent property tax ; interest ; waiverHB2026nuclear emergency management ; appropriation ; assessmentsHB2027leaving accident scene ; private propertyHB2028treasurer ; investment of trust fundsHB2029barbering and cosmetology board ; consolidation ( NOW .\n parental right ; sex education instruction ) HB2036electric cooperatives ; broadband service ; feesHB2037geological survey ; state geologistHB2038salvage permit ; big game animalsHB2039elections ; hand count ; five percent ( NOW .\n library ; historic name ; establishment ) HB2059retirement system ; benefit computation ; return-to-workHB2060schools ; pledge ; quiet reflectionHB2061CTEDs ; nonprofit ; postsecondary institution ; agreementsHB2062student apprenticeship program ; tax creditsHB2063schools ; student promotionsHB2064personal finance course ; requirement ; appropriationHB2065medical freedom ; parental rightsHB2066arrest procedure ; magistratesHB2067criminal conviction ; set aside ; applicabilityHB2068appropriation ; overpass ; State Route 347HB2069genetic test ; private property ( NOW .\n court fee ; digital evidence ; storage ) HB2077state lake improvement fund ; appropriationsHB2078groundwater ; waterlogged area exemption ; dateHB2079conservation district ; water ; invasive vegetationHB2080agricultural employment relation board ; continuationHB2081Arizona department of agriculture ; continuationHB2082coercion ; theft by extortionHB2083safety feature ; autonomous vehicle ; prohibitionsHB2084DUI ; marijuana ; impairmentHB2085real estate ; employee ; rent collectionHB2086technical correction ; process serviceHB2087technical correction ; estatesHB2088technical correction ; ballot ; presidential candidatesHB2089technical correction ; cease ; desist orderHB2090luxury tax ; exemption ; technical correctionHB2091water resource annual reportHB2092rulemaking review ; time frameHB2093pesticides ; restrict sale and useHB2094insurance coverage ; prosthetics ; orthoticsHB2095food packaging ; prohibitionsHB2096medicare supplement insurance ; guarantee availabilityHB2097ACJC ; victim compensation fund ; allocationHB2098missing child ; mandatory reporting ( NOW .",
+      "injected": false
+    },
+    {
+      "report_id": "248012",
+      "link": "https://floridapolitics.com/archives/476077-sunburn-the-morning-read-of-whats-hot-in-florida-politics-12-2-21/",
+      "domain": "floridapolitics.com",
+      "domain_raw": "https://floridapolitics.com/archives/476077-sunburn-the-morning-read-of-whats-hot-in-florida-politics-12-2-21/",
+      "content": "PeteFederalForeign AffairsEmails & Opinions Senate panel tell to mull add financial planning , tax advice to state employee benefit package Lauren Book target by cyberstalking , sexual harassment , extortion ; FDLE investigation ongoing Here ’ s the day that be — and will be — in Florida politics .\n The Summit begin with a table-setter talk from Florida Chamber President and CEO Mark Wilson title “ Planning for Florida ’ s Insurance Future , ” follow by Chief Financial Officer Jimmy Patronis , who will detail the current state of Florida ’ s insurance industry .\n Rates be rise year after year , and lawmaker have attempt to steady them with bill to curb litigation .\n Citizens Communications Chief Christine Ashburn will expound on how the litigation landscape impact the state in a conversation with the Personal Insurance Federation of Florida President Michael Carlson .\n While the Supreme Court be be ask to overturn a watershed decision and 50 year of court precedent , Representative @ BenDiamondFL and I be fight to protect woman and codify reproductive health care in Florida .\n Petersburg Mayor — 35 ; NFL season end — 38 ; 2022 Legislative Session start — 40 ; Florida ’ s 20th Congressional District Election — 40 ; Special Elections in Senate District 33 , House District 88 & 94 — 40 ; Florida Chamber ’ s 2022 Legislative Fly-In and Reception — 40 ; Florida TaxWatchs 2022 State of the Taxpayer Day — 41 ; Joel Coen ’ s ’ The Tragedy of Macbeth ’ on Apple TV+ — 43 ; NFL playoff begin — 44 ; ‘ Ozark ’ final season begin — 50 ; ‘ Billions ’ begin — 52 ; XXIV Olympic Winter Games begin — 64 ; Super Bowl LVI — 73 ; ‘ The Walking Dead ’ final season part two begin — 80 ; Daytona 500 — 80 ; CPAC begin — 84 ; St .\n — TOP STORY — “ Critical race theory become flashpoint for GOP , UF head into Legislative Session ” via Ana Ceballos of the Miami Herald/Tampa Bay Times — As Florida Republican lawmaker rush to introduce bill that target the teaching of critical race theory in state institution , a University of Florida professor be claim university official have already ask faculty member not to use the word “ critical ” and “ race ” in the curriculum to avoid political backlash .\n The claim underscore widen allegation by faculty member that the politics of the day be influence the state ’ s flagship university , even a university leader have declare UF “ free from undue influence .\n “ DeSantis seek election fraud crackdown but ignore dark money-backed sham candidate ” via Gray Rohrer of the Orlando Sentinel — DeSantis want a new law enforcement division to investigate and punish election crime , but he ’ s say little about the ongoing criminal case involve “ ghost ” candidate that help swing one South Florida state Senate race in the GOP ’ s favor and influence two others .",
+      "injected": false
+    },
+    {
+      "report_id": "263909",
+      "link": "https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx",
+      "domain": "oregonlegislature.gov",
+      "domain_raw": "https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx",
+      "content": "Assessment and taxation ; uniform rule ; uniformity of operation of law 1a .\n Poll or head tax ; declaration of emergency in tax law 1b .\n Legislature to provide revenue to pay current state expense and interest 3 .\n Tax impose only by law ; statement of purpose 3a .\n Use of revenue from tax on motor vehicle use and fuel ; legislative review of allocation of tax between vehicle class 3b .\n Deficiency of fund ; tax levy to pay 7 .\n Appropriation law not to contain provision on other subject 8 .\n Stationery for use of state 9 .\n Revenue estimate ; retention of excess corporate tax revenue in General Fund for public education funding ; return of other excess revenue to taxpayer ; legislative increase in estimate 15 .\n Prohibition on tax , fee or other assessment upon transfer of interest in real property ; exception Section 1 .",
+      "injected": false
+    },
+    {
+      "report_id": "7706183",
+      "link": "https://legiscan.com/US/pending/house-ways-means-committee/id/2317",
+      "domain": "legiscan.com",
+      "domain_raw": "https://legiscan.com/US/pending/house-ways-means-committee/id/2317",
+      "content": "[ Detail ] [ Text ] [ Discuss ] 2021-11-23To House Ways And Means Committee USHB6057Intro25 % To create a short form tax return to simplify the return process for certain taxpayer live abroad , and for other purpose .\n [ Detail ] [ Text ] [ Discuss ] 2021-11-19To House Ways And Means Committee USHB6049Intro25 % To amend the Internal Revenue Code of 1986 to modify the limitation on the deduction for State and local tax , etc .\n [ Detail ] [ Text ] [ Discuss ] 2021-11-18To House Ways And Means Committee USHB6045Intro25 % To amend the Internal Revenue Code of 1986 to provide for a tax credit for newspaper subscription .\n [ Detail ] [ Text ] [ Discuss ] 2021-11-18To House Ways And Means Committee USHB6051Intro25 % To amend the Internal Revenue Code of 1986 to establish a refundable tax credit to increase the take-home pay of American worker and enhance their financial stability , and for other purpose .\n [ Detail ] [ Text ] [ Discuss ] 2021-11-15To House Ways And Means Committee USHB5972Intro25 % To amend the Internal Revenue Code of 1986 to allow employer a credit against income tax for employee who participate in qualified apprenticeship program .",
+      "injected": false
+    },
+    {
+      "report_id": "2781887",
+      "link": "https://www.senate.mn/departments/secretary/info/publications/popularbills.html",
+      "domain": "senate.mn",
+      "domain_raw": "https://www.senate.mn/departments/secretary/info/publications/popularbills.html",
+      "content": "Providing for gender equality under the law .\n Creating a dedicate fund for long-term care service ; close a tax loophole by levy a tax on individual with income not tax for Social Security purpose to fund long-term care service .\n Requiring phaseout of tax on real and personal property ; require the commissioner of revenue to implement a progressive tax base on individual income .\n Requiring state and local jail and prison inmate to be house in publicly own and operate jail and prison ; prohibit the state and county from contract with private prison .\n Requiring all federal fund receive for COVID-19 purpose to be spend pursuant to a direct appropriation by law .\n Excluding federal PPP loan forgiveness from state income tax ; provide certain business entity the option to file a C-option corporation .\n Regulating data collect by the state 's COVID-19 vaccine connector tool .\n Requiring the commissioner of education to suspend any ongoing review or revision of state social study standard ; require the commissioner to dissolve the current social study standard review committee and appoint new member to the committee .",
+      "injected": false
+    },
+    {
+      "report_id": "8053983",
+      "link": "https://web.csg.org/covid19/executive-orders/",
+      "domain": "web.csg.org",
+      "domain_raw": "https://web.csg.org/covid19/executive-orders/",
+      "content": "You can choose to view executive order by state or classification by select from the two button below .\n Monitoring and Preventing the Spread of COVID-19 Executive Order 2021-19ARKANSAS• State of Emergency declared• EO 20-04 Authorizes fund from Governor ’ s Disaster Fund to be use at discretion of Arkansas Division of Emergency Management • EO 20-05 Suspends telemedicine provisions• Executive Order 20-06 To Amend Executive Order 20-03 Regarding the Public Health Emergency • Governor Hutchinson Expedites Unemployment Benefits For Those Impacted by COVID-19 • Governor Hutchinson Announces Relief for Businesses , Child-care Providers to Ease COVID-19 Impact• EO 20-08 Ordering Funds Released to Defray Program and Administrative Costs Associated with COVID-19• EO 20-09 To amend EO 20-03 for the purpose of extend the state individual tax filing deadline a a result of COVID-19 • Proclamation .\n 02 Renewing the Public Health State of Emergency to assist with the state response to COVID-19• 04 .\n 05 Calling up additional Georgia National Guard troop to assist in the state response to COVID-19• 04 .\n 01 Renewing the Public Health State of Emergency issue on March 14 and renew on April 8 to assist with the state response to COVID-19• 05 .",
+      "injected": false
+    },
+    {
+      "report_id": "6532144",
+      "link": "https://www.legis.iowa.gov/law/statutory/acts/enrolledBills",
+      "domain": "legis.iowa.gov",
+      "domain_raw": "https://www.legis.iowa.gov/law/statutory/acts/enrolledBills",
+      "content": "04/28/2021 05/10/2021 07/01/2021 HF 228 A bill for an act relate to voluntary diversity plan under the state ’ s open enrollment law and include effective date provision .\n 03/29/2021 04/12/2021 07/01/2021 HF 280 A bill for an act authorize the department of transportation to renew certain valid commercial driver ’ s license without examination , include by electronic renewal , and include effective date provision .\n 04/28/2021 05/20/2021 07/01/2021 HF 302 A bill for an act establish a graduated eligibility phase-out program for state child care assistance .\n 04/27/2021 05/20/2021 07/01/2021 HF 308 A bill for an act relate to eligibility requirement for student under the senior year plus program and include effective date and applicability provision .\n 05/17/2021 06/16/2021 06/16/2021 HF 314 A bill for an act relate to notification of the general assembly concern certain state government lease and real property acquisition .\n 05/07/2021 06/08/2021 07/01/2021 HF 367 A bill for an act exempt from the state individual income tax the earnings from a burial trust fund , and include retroactive applicability provision .\n 05/19/2021 06/08/2021 07/01/2021 01/01/2021 HF 368 A bill for an act relate to the administration of the reimbursement for rent constitute property tax pay and relate matter and include effective date provision .",
+      "injected": false
+    }
+  ],
+  "extractor": [
+    {
+      "report_id": "9024711",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year began in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The report discusses an electric vehicle tax and related legislative discussions but does not mention the state hospital bed tax or the constitutional requirements regarding the origination of tax laws.\n\n3. **Extract Relevant Content**: \n   - There are no sections in the report that address the claim regarding the state hospital bed tax or the constitutional requirement for tax laws to start in the House.\n\n4. **Ensure Clarity**: \n   - Since there is no relevant content to clarify, this step is not applicable.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "2922908",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year started in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The report discusses emergency powers, legislative processes, and constitutional norms but does not specifically address the claim regarding the state tax law's origination or the specific case of the hospital bed tax.\n\n3. **Extract Relevant Content**: \n   - There are no sections in the report that directly relate to the claim about the state tax law needing to start in the House or the specific renewal of the state hospital bed tax starting in the Senate.\n\n4. **Ensure Clarity**: \n   - Since there is no relevant content found in the report, there are no pronouns or references to clarify.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "2099507",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year began in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The report primarily discusses definitions and responsibilities related to the comptroller of public accounts in Texas, penalties for neglecting duties, and the role of the attorney general. It does not address the legislative process regarding tax laws or the specific claim about the hospital bed tax renewal.\n\n3. **Extract Relevant Content**: \n   - There are no sections in the report that directly relate to the claim about the origin of state tax laws or the specific situation regarding the hospital bed tax renewal.\n\n4. **Ensure Clarity**: \n   - Since there is no relevant content to clarify, this step is not applicable.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "7203615",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year started in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The report discusses various legislative actions, including tariff legislation and income tax provisions, but does not specifically mention state tax laws or the process of how they should originate.\n\n3. **Extract Relevant Content**: \n   - There are no sections in the report that directly address the claim regarding state tax laws originating in the House or the specific case of the state hospital bed tax starting in the Senate.\n\n4. **Ensure Clarity**: \n   - Since there is no relevant content found in the report, there are no pronouns or references to clarify.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "2432285",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year began in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The news report does not contain any information regarding state tax laws, the House, the Senate, or the constitutionality of tax law processes. The content primarily discusses housing issues, political actions related to housing, and criticisms of government policies.\n\n3. **Extract Relevant Content**: \n   - Since the report does not contain any relevant information regarding the claim about state tax law processes, there are no sentences or segments to extract.\n\n4. **Ensure Clarity**: \n   - There are no references or pronouns to clarify since no relevant content was found.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "8889461",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year started in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The report discusses the history of income tax laws and their constitutional implications but does not specifically address state tax laws or the process of how they should originate.\n\n3. **Extract Relevant Content**: \n   - There is no content in the report that directly relates to the claim about state tax laws needing to start in the House or the specific case of the state hospital bed tax starting in the Senate.\n\n4. **Ensure Clarity**: \n   - Since there is no relevant content, there are no pronouns or references to clarify.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "9374605",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must start in the House.\n   - The renewal of the state hospital bed tax this year started in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The report discusses various state tax changes and reforms but does not specifically address the procedural requirements for how state tax laws must be initiated (i.e., whether they must start in the House or can start in the Senate).\n\n3. **Extract Relevant Content**: \n   - There are no sections in the report that directly relate to the claim regarding the constitutional requirement for state tax laws to start in the House or the specific case of the state hospital bed tax starting in the Senate.\n\n4. **Ensure Clarity**: \n   - Since there is no relevant content found in the report, there are no pronouns or references to clarify.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "9640392",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year started in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The news report discusses various aspects of human rights, indigenous people's rights, and the constitution but does not mention state tax laws, the House, the Senate, or the renewal of the state hospital bed tax.\n\n3. **Extract Relevant Content**: \n   - Since the report does not contain any information related to the claim about state tax laws and their constitutional requirements, there are no relevant sentences or segments to extract.\n\n4. **Ensure Clarity**: \n   - There are no references or pronouns to clarify since no relevant content exists.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "6573151",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year started in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The report discusses legislative processes, budget acts, and appropriations but does not specifically mention the origin of tax laws or the renewal of the state hospital bed tax.\n\n3. **Extract Relevant Content**: \n   - The report does not contain any specific information regarding the claim about the state tax law needing to start in the House or the renewal of the state hospital bed tax starting in the Senate.\n\n4. **Ensure Clarity**: \n   - Since there is no relevant content found in the report that addresses the claim, there are no pronouns or references to clarify.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "1841953",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**:\n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year started in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**:\n   - The report discusses state provider taxes, their revenue generation, and their implications on health policy and fiscal policy.\n   - It mentions the legislative process related to provider taxes but does not explicitly state the constitutional requirements regarding where tax laws must originate.\n\n3. **Extract Relevant Content**:\n   - The report does not provide direct evidence regarding the claim about the constitutional requirement for tax laws to start in the House or the specific situation of the hospital bed tax starting in the Senate.\n\n4. **Ensure Clarity**:\n   - Since the report does not contain relevant evidence regarding the claim, there are no pronouns or ambiguous references to clarify.\n\n5. **Return the Review as a JSON Object**:\n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "1925243",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year started in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The report primarily lists various House Concurrent Resolutions (HCR) and House Bills (HB) without providing specific details about the procedures or origins of tax laws, particularly the state hospital bed tax.\n\n3. **Extract Relevant Content**: \n   - The report does not contain any specific information regarding the claim about the state hospital bed tax or its legislative process. It lacks any mention of the House or Senate's role in tax law initiation.\n\n4. **Ensure Clarity**: \n   - Since there is no relevant content to clarify or resolve, this step is not applicable.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "248012",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year started in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The report discusses various topics related to Florida politics, including tax-related discussions, but does not specifically mention the process of how state tax laws are initiated or the renewal of the state hospital bed tax.\n\n3. **Extract Relevant Content**: \n   - There is no content in the report that directly addresses the claim regarding the constitutional process for state tax laws or the specific situation of the state hospital bed tax renewal.\n\n4. **Ensure Clarity**: \n   - Since there is no relevant content to clarify, this step is not applicable.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "263909",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year started in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The report discusses various aspects of taxation and legislative procedures but does not explicitly mention the requirement for tax laws to start in the House or the specific case of the state hospital bed tax.\n\n3. **Extract Relevant Content**: \n   - The report does not contain any specific sentences or segments that directly address the claim regarding the constitutional requirement for tax laws to start in the House or the renewal of the state hospital bed tax starting in the Senate.\n\n4. **Ensure Clarity**: \n   - Since there is no relevant content found in the report, there are no pronouns or references to clarify.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "7706183",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year began in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The report primarily discusses various tax-related bills introduced to the House Ways and Means Committee. However, it does not provide any information regarding the state hospital bed tax or its legislative process.\n\n3. **Extract Relevant Content**: \n   - Since the report does not contain any information about the state hospital bed tax or its legislative origin, there are no relevant sentences or segments to extract.\n\n4. **Ensure Clarity**: \n   - There are no references or pronouns to clarify since no relevant content was found.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "2781887",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year began in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The news report discusses various legislative actions and requirements but does not specifically mention the process of how state tax laws should originate or the specific case of the state hospital bed tax renewal.\n\n3. **Extract Relevant Content**: \n   - There are no sections in the report that directly address the claim regarding the constitutional requirement for state tax laws to start in the House or the specific situation of the state hospital bed tax renewal.\n\n4. **Ensure Clarity**: \n   - Since there is no relevant content found in the report, there are no pronouns or references to clarify.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "8053983",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year began in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The news report primarily discusses executive orders related to COVID-19 and does not mention state tax laws, the House, the Senate, or the hospital bed tax.\n\n3. **Extract Relevant Content**: \n   - Since the report does not contain any information regarding the claim about state tax law procedures or the specific issue of the hospital bed tax renewal, there are no relevant sentences or segments to extract.\n\n4. **Ensure Clarity**: \n   - There are no references or pronouns to clarify since no relevant content exists.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    },
+    {
+      "report_id": "6532144",
+      "have_evidence": false,
+      "evidence": "",
+      "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year started in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Content Analysis**: \n   - The news report lists various bills and their details but does not specifically mention the state hospital bed tax or the constitutional requirement regarding the origin of tax laws.\n\n3. **Extract Relevant Content**: \n   - Since the report does not contain any information regarding the state hospital bed tax or the constitutional requirement that tax laws must start in the House, there is no relevant content to extract.\n\n4. **Ensure Clarity**: \n   - There are no references or pronouns to clarify since no relevant content was found.\n\n5. **Return the Review as a JSON Object**: \n```json\n{\n  \"have_evidence\": \"false\",\n  \"evidence\": \"\"\n}\n```",
+      "skipped": null
+    }
+  ],
+  "verifier": {
+    "input_evidence": [],
+    "evidence": [
+      "Many state legislatures require tax laws to originate in the House.",
+      "The constitutionality of the process depends on the specific state constitution and its legislative rules.",
+      "Specific information about the state in question is needed to verify the claim."
+    ],
+    "raw_response": "1. **Identify Key Points in the Claim**: \n   - Any state tax law must originate in the House.\n   - The renewal of the state hospital bed tax this year started in the Senate.\n   - This process is claimed to be unconstitutional.\n\n2. **Verify Evidence**: \n   - The claim states that state tax laws must start in the House. This is generally true in many state legislatures, as many states have rules similar to the U.S. Congress where tax legislation must originate in the lower house (House of Representatives).\n   - The claim also states that the renewal of the state hospital bed tax started in the Senate. Without specific information about the state in question, it is difficult to verify this claim.\n   - The assertion that this process is unconstitutional depends on the specific state constitution and its rules regarding tax legislation.\n\n3. **Correct Incorrect Evidence**: \n   - Since no evidence was provided, there is nothing to correct. However, it is important to note that the constitutionality of the tax law process would need to be evaluated based on the specific state’s constitution.\n\n4. **Supplement Missing Information**: \n   - To supplement the claim, it would be beneficial to include information about the specific state’s legislative process regarding tax laws. For example, if the claim pertains to a state like Texas, it is known that tax legislation must originate in the House. However, if the claim pertains to a state with different rules, that would need to be clarified.\n\n5. **Return All Evidence**: \n   - Since there is no evidence provided, I will create a JSON object that reflects the claim and notes the lack of evidence while also indicating the need for specific state information to verify the claim fully.\n\n```json\n{\n  \"claim\": \"Any state tax law has to start in the House and the renewal of the state hospital bed tax this year started in the Senate, which is unconstitutional.\",\n  \"evidence\": [\n    \"Many state legislatures require tax laws to originate in the House.\",\n    \"The constitutionality of the process depends on the specific state constitution and its legislative rules.\",\n    \"Specific information about the state in question is needed to verify the claim.\"\n  ]\n}\n```"
+  },
+  "delphi_rounds": [],
+  "final": null,
+  "stopped_reason": null,
+  "error": null
+}

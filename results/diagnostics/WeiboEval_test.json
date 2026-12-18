@@ -1,0 +1,37 @@
+{
+  "dataset": "WeiboEval",
+  "split": "test",
+  "duplicates": {
+    "n_reports": 3276,
+    "n_claims": 187,
+    "n_claims_with_a_duplicate": 124,
+    "claim_rate": 0.6631016042780749,
+    "n_duplicate_reports": 316,
+    "duplicate_rate": 0.09645909645909646,
+    "n_jaccard_duplicates": 227,
+    "jaccard_duplicate_rate": 0.0692918192918193,
+    "n_embedding_duplicates": 311,
+    "embedding_duplicate_rate": 0.09493284493284493,
+    "jaccard_threshold": 0.9,
+    "cosine_threshold": 0.92
+  },
+  "cache": "/Users/caohuuminh/Library/CloudStorage/OneDrive2-Personal/CLASS 1/RMIT MAI/IDM/ASM2/cache/original",
+  "n_cache_records": 0,
+  "untraceable_verifier_evidence": {
+    "n_claims_scored": 0,
+    "n_claims_missing_verifier": 0,
+    "n_evidence_items": 0,
+    "n_untraceable": 0,
+    "untraceable_rate": null,
+    "trace_f1_threshold": 0.55,
+    "examples": []
+  },
+  "flipped_consensus": {
+    "n_correct_round1_majority": 0,
+    "n_debated_after_correct_round1": 0,
+    "n_flipped_by_debate": 0,
+    "flipped_rate": null,
+    "n_finalizer_override_wrong": 0,
+    "examples": []
+  }
+}

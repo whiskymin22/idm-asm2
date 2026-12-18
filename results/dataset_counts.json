@@ -1,0 +1,80 @@
+{
+  "RAWFC": {
+    "train": {
+      "claims": 1612,
+      "reports": 33862,
+      "labels": {
+        "half-true": 537,
+        "true": 561,
+        "false": 514
+      }
+    },
+    "val": {
+      "claims": 200,
+      "reports": 4127,
+      "labels": {
+        "half-true": 67,
+        "true": 67,
+        "false": 66
+      }
+    },
+    "test": {
+      "claims": 200,
+      "reports": 4278,
+      "labels": {
+        "half-true": 67,
+        "true": 67,
+        "false": 66
+      }
+    }
+  },
+  "LIAR-RAW": {
+    "train": {
+      "claims": 10065,
+      "reports": 114721,
+      "labels": {
+        "pants-fire": 812,
+        "true": 1647,
+        "half-true": 2087,
+        "barely-true": 1611,
+        "mostly-true": 1950,
+        "false": 1958
+      }
+    },
+    "val": {
+      "claims": 1274,
+      "reports": 18243,
+      "labels": {
+        "mostly-true": 251,
+        "true": 169,
+        "barely-true": 236,
+        "pants-fire": 115,
+        "false": 259,
+        "half-true": 244
+      }
+    },
+    "test": {
+      "claims": 1251,
+      "reports": 21408,
+      "labels": {
+        "half-true": 263,
+        "pants-fire": 86,
+        "mostly-true": 238,
+        "false": 249,
+        "true": 205,
+        "barely-true": 210
+      }
+    }
+  },
+  "WeiboEval": {
+    "test": {
+      "claims": 187,
+      "reports": 3276,
+      "labels": {
+        "true": 61,
+        "half-true": 65,
+        "false": 61
+      }
+    }
+  }
+}

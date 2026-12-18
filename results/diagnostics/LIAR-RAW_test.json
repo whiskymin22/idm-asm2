@@ -1,0 +1,37 @@
+{
+  "dataset": "LIAR-RAW",
+  "split": "test",
+  "duplicates": {
+    "n_reports": 21408,
+    "n_claims": 1251,
+    "n_claims_with_a_duplicate": 124,
+    "claim_rate": 0.0991207034372502,
+    "n_duplicate_reports": 183,
+    "duplicate_rate": 0.008548206278026906,
+    "n_jaccard_duplicates": 111,
+    "jaccard_duplicate_rate": 0.0051849775784753365,
+    "n_embedding_duplicates": 183,
+    "embedding_duplicate_rate": 0.008548206278026906,
+    "jaccard_threshold": 0.9,
+    "cosine_threshold": 0.92
+  },
+  "cache": "/Users/caohuuminh/Library/CloudStorage/OneDrive2-Personal/CLASS 1/RMIT MAI/IDM/ASM2/cache/original",
+  "n_cache_records": 0,
+  "untraceable_verifier_evidence": {
+    "n_claims_scored": 0,
+    "n_claims_missing_verifier": 0,
+    "n_evidence_items": 0,
+    "n_untraceable": 0,
+    "untraceable_rate": null,
+    "trace_f1_threshold": 0.55,
+    "examples": []
+  },
+  "flipped_consensus": {
+    "n_correct_round1_majority": 0,
+    "n_debated_after_correct_round1": 0,
+    "n_flipped_by_debate": 0,
+    "flipped_rate": null,
+    "n_finalizer_override_wrong": 0,
+    "examples": []
+  }
+}
